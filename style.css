@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+html,body{
+    height: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    line-height: 1.8em;
+    color: #666;
+}
+
+.pimg1{
+    background-image: url(image/image1.png);
+    min-height: 100%;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.pimg2{
+    background-image: url(image/image2.png);
+    min-height: 400px;
+}
+
+.pimg3{
+    background-image: url(image/image3.png);
+    min-height: 400px;
+}
+.pimg1, .pimg2,.pimg3{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.ptext{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: black;
+    font-size: 27px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.textBg{
+    background-color: #313534;
+    color: #fff;
+    padding: 20px;
+
+}
+
+.section{
+    padding: 50px 80px;
+    text-align: center;
+
+}
+
+.section_light{
+    background-color: #f4f4f4;
+    color: #666;
+}
+
+.section-dark{
+    background-color: #282e34;
+    color: #ddd;
+}
+
+
+/* ---------- Responsive Design ---------- */
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+
+    /* Parallax fix for mobile */
+    .pimg1, .pimg2, .pimg3 {
+        background-attachment: scroll;   /* mobile me fixed disabled */
+        min-height: 300px;               /* height adjust */
+    }
+
+    .ptext {
+        top: 40%;                        /* text thoda upar */
+        font-size: 20px;                 /* text small */
+        letter-spacing: 4px;
+    }
+
+    .textBg {
+        padding: 10px 15px;
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 30px 20px;              /* content padding reduce */
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 480px) {
+
+    .ptext {
+        font-size: 18px;
+        top: 35%;
+    }
+
+    .textBg {
+        padding: 8px 10px;
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 20px 15px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
